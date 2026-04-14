@@ -29,13 +29,13 @@ body {
 }
 .nav-link:hover {
   transition: all 300ms linear;
-  background-color: rgb(213, 67, 67);
+  background-color: #63a400;
   color: black !important;
 }
 
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
-  background-color: rgb(213, 67, 67) !important;
+  background-color: #63a400 !important;
   color: black !important;
 }
 
@@ -44,13 +44,13 @@ body {
 }
 
 .card_shadow {
-  padding: 20px 10px !important;
-  box-shadow: rgb(85, 91, 255) 0px 0px 0px 3px, rgb(31, 193, 27) 0px 0px 0px 6px,
-    rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px,
-    rgb(255, 85, 85) 0px 0px 0px 15px;
+  padding: 10px 10px !important;
+  box-shadow:  rgb(31, 193, 27) 0px 0px 0px 6px;
+    /* rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px,
+    rgb(255, 85, 85) 0px 0px 0px 15px; */
 }
 .marq_parent {
-  background-color: rgb(213, 67, 67);
+  background-color: #63a400;
   border: 1px dotted red;
   line-height: 100%;
 }
@@ -61,7 +61,7 @@ body {
 
 /* Active Tab Style */
 .active_tab {
-  background-color: rgb(213, 67, 67) !important;
+  background-color: #63a400 !important;
   color: white;
 }
 
@@ -73,7 +73,7 @@ body {
 
 /* Hover Effect */
 .myTab:hover {
-  background-color: rgb(213, 67, 67) !important;
+  background-color: #63a400 !important;
   color: white;
 }
 
