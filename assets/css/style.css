@@ -1,0 +1,102 @@
+/* font family */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  text-decoration: none !important;
+  list-style-type: none !important;
+  
+}
+
+body {
+  font-family: "poppins", "sans serif";
+  background-color: #EBEBEB;
+}
+/* common classes */
+.max_w_750 {
+  max-width: 750px !important;
+}
+
+.nav-item {
+  width: 100%;
+}
+.image_rounde{
+  border-radius: 55px;
+}
+.nav-link {
+  transition: all 300ms linear;
+  padding: 8px !important;
+  color: black !important;
+}
+.nav-link:hover {
+  transition: all 300ms linear;
+  background-color: rgb(213, 67, 67);
+  color: black !important;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  background-color: rgb(213, 67, 67) !important;
+  color: black !important;
+}
+
+.common_card {
+  padding: 10px;
+}
+
+.card_shadow {
+  padding: 20px 10px !important;
+  box-shadow: rgb(85, 91, 255) 0px 0px 0px 3px, rgb(31, 193, 27) 0px 0px 0px 6px,
+    rgb(255, 217, 19) 0px 0px 0px 9px, rgb(255, 156, 85) 0px 0px 0px 12px,
+    rgb(255, 85, 85) 0px 0px 0px 15px;
+}
+.marq_parent {
+  background-color: rgb(213, 67, 67);
+  border: 1px dotted red;
+  line-height: 100%;
+}
+.card_shadow div .btn-success{
+  background: linear-gradient(to right, rgb(0, 128, 0), rgb(255, 0, 0)) !important;
+  border: none;
+}
+
+/* Active Tab Style */
+.active_tab {
+  background-color: rgb(213, 67, 67) !important;
+  color: white;
+}
+
+/* Tab Button Styling */
+.myTab {
+  cursor: pointer;
+  transition: all 300ms linear;
+}
+
+/* Hover Effect */
+.myTab:hover {
+  background-color: rgb(213, 67, 67) !important;
+  color: white;
+}
+
+.tab_image {
+  max-width: 118px;
+  border-radius: 40px;
+  padding: 4px;
+  object-fit: contain;
+}
+.ml_0 {
+  margin-left: 0 !important;
+}
+@media (max-width: 576px) {
+  .image_rounde{
+  border-radius: 15px;
+}
+  .tab_image {
+  max-width: 118px;
+  border-radius: 20px;
+  padding: 0px;
+  object-fit: contain;
+}
+  .tab_image {
+    max-width: 60px;
+  }
+}
