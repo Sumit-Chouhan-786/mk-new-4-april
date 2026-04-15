@@ -43,6 +43,7 @@ body {
   padding: 10px;
 }
 
+
 .card_shadow {
   padding: 10px 10px !important;
   box-shadow:  rgb(31, 193, 27) 0px 0px 0px 6px;
@@ -54,8 +55,20 @@ body {
   border: 1px dotted red;
   line-height: 100%;
 }
+.bg_tringa{
+  background: linear-gradient(180deg,
+  #fe3502,
+  rgb(255, 255, 255),
+  rgb(19, 136, 8)
+) !important;
+}
 .card_shadow div .btn-success{
-  background: linear-gradient(to right, rgb(0, 128, 0), rgb(255, 0, 0)) !important;
+background: linear-gradient(180deg,
+  #fe3502,
+  rgb(255, 255, 255),
+  rgb(19, 136, 8)
+) !important;
+color:green;
   border: none;
 }
 
